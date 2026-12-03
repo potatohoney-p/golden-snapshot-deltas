@@ -1,0 +1,13 @@
+{
+  "record_id": "rec-000617",
+  "phase": "retrieve",
+  "metric": "recall",
+  "value": 39.8756,
+  "sample_size": 1105,
+  "digest": "331669aac3c6acadc86bcae1f32a1a78",
+  "window": {
+    "start": "2026-09-02",
+    "span_hours": 1
+  },
+  "notes": "deterministic fixture generated for harness validation"
+}
